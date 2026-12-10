@@ -1,1 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infographic: The Strategy at a Glance | Maya Terzi</title>
+<meta name="description" content="A data infographic for my MK 400 growth strategy for Byredo: why sampling matters, how the Scent Match Discovery Set is priced, and the first-year targets.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/project.css">
+<style>
+  .ig{background:var(--glass);border:1px solid var(--line);padding:2.5rem}
+  .ig-title{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:200;line-height:1.15;margin:0 0 2.5rem;max-width:24ch}
+  .ig h3{font-size:1.1rem;font-weight:400;margin:0 0 .35rem}
+  .ig .sub{margin:0 0 1.25rem;color:var(--soft);font-size:.92rem;max-width:56ch}
+  .block{padding:2rem 0;border-top:1px solid var(--line)}
+  .rows{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+  .row{display:grid;grid-template-columns:minmax(9rem,16rem) 1fr 4.5rem;gap:1rem;align-items:center;font-size:.95rem}
+  .row b{font-weight:400;text-align:right}
+  .bar{height:.9rem;background:#E4E3DF}
+  .bar i{display:block;height:100%;width:var(--w);background:var(--ink);transform-origin:left}
+  .bar.hl i{background:var(--ink)}.bar.mute i{background:#9A9893}
+  .js .bar i{transform:scaleX(0)}
+  .js .in .bar i{transform:scaleX(1);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+  .calc{margin:0;padding:0;list-style:none;font-size:.95rem}
+  .calc li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px solid var(--line)}
+  .calc span{color:var(--soft)}
+  .calc .tot{font-weight:400;border-bottom:0;padding-top:.8rem}
+  .src{margin:1.5rem 0 0;font-size:.82rem;color:var(--soft);max-width:70ch}
+  .tools{margin-top:1.25rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+  @media (max-width:820px){.ig{padding:1.25rem}.row{grid-template-columns:1fr 3.5rem}.row .bar{grid-column:1/-1;grid-row:2}.row b{text-align:right}.two{grid-template-columns:1fr;gap:2rem}}
+  @media (prefers-reduced-motion:reduce){.js .bar i{transform:none}.js .in .bar i{transition:none}}
+  @media print{.site-header,.site-footer,.p-next,.tools,.p-intro,.p-sec{display:none}.ig{border:0;padding:0}.block{break-inside:avoid}}
+</style>
+</head>
+<body>
+<script>document.body.classList.add("js")</script>
+<header class="site-header"><div class="wrap">
+  <a class="wordmark" href="index.html">Maya Terzi</a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="brand.html">The Brand</a>
+    <div class="has-menu">
+      <a href="index.html#work" aria-current="page">Projects</a>
+      <ul class="menu">
+        <li><a href="persona.html">Persona</a></li>
+        <li><a href="infographic.html" aria-current="page">Infographic</a></li>
+        <li><a href="executional-1.html">Executional Element 1</a></li>
+        <li><a href="executional-2.html">Executional Element 2</a></li>
+        <li><a href="ai-agent.html">AI Rollout Agent</a></li>
+        <li><a href="executive-deck.html">Executive PowerPoint</a></li>
+      </ul>
+    </div>
+    <a href="contact.html">Contact</a>
+  </nav>
+</div></header>
 
+<main class="wrap">
+  <section class="p-intro" aria-labelledby="title">
+    <h1 id="title">Infographic</h1>
+    <p>The data behind my Byredo strategy, in one view.</p>
+  </section>
+
+  <section class="p-sec" aria-labelledby="challenge">
+    <h2 id="challenge">Challenge</h2>
+    <div>
+      <p>The plan rests on research from three chapters. The infographic needed to make three things clear at a glance: sensory-first shoppers want to sample before they buy, the Scent Match Discovery Set costs less per scent than its closest alternatives, and what the two marketing actions aim to deliver in their first year.</p>
+    </div>
+  </section>
+
+  <section class="p-sec" aria-labelledby="approach">
+    <h2 id="approach">Approach</h2>
+    <div>
+      <p>I selected the figures that support a decision in the plan from Chapters 2 to 4, and recalculated each one from my stated assumptions. I built the infographic as a page in code, so each chart reads at full resolution on any screen and can be saved as a PDF.</p>
+      <p class="ai-note"><strong>Kept vs. changed.</strong> <!-- TODO: confirm this matches what you did, and edit --> I used Claude to turn the figures from my report into this layout. I kept its structure of need, price, and targets, and I checked every number against my chapters, correcting wording so it matches the assumptions stated in my report.</p>
+    </div>
+  </section>
+
+  <section class="p-docs" aria-labelledby="documents">
+    <h2 id="documents">Documents</h2>
+    <div class="ig" id="infographic">
+      <h3 class="ig-title" style="font-size:clamp(1.6rem,3vw,2.3rem)">Byredo discovery strategy at a glance</h3>
+
+      <div class="block">
+        <h3>Shoppers want proof before they commit</h3>
+        <p class="sub">Share of U.S. fragrance buyers by purchase behavior</p>
+        <ul class="rows">
+          <li class="row"><span>Prioritize sampling</span><span class="bar hl"><i style="--w:73%"></i></span><b>73%</b></li>
+          <li class="row"><span>Weigh scent profile</span><span class="bar hl"><i style="--w:70%"></i></span><b>70%</b></li>
+          <li class="row"><span>Weigh price and value</span><span class="bar mute"><i style="--w:62%"></i></span><b>62%</b></li>
+          <li class="row"><span>Spent under $50 last time</span><span class="bar mute"><i style="--w:57%"></i></span><b>57%</b></li>
+        </ul>
+        <p class="src">Sampling and scent profile: women’s fine fragrance buyers (The Benchmarking Company, 2025). Price and value, and spend: American fragrance users (Bali, 2025).</p>
+      </div>
+
+      <div class="block">
+        <h3>More scents chosen by you, at a lower cost each</h3>
+        <p class="sub">Price per vial in discovery sets</p>
+        <ul class="rows">
+          <li class="row"><span>Diptyque build-your-own, five 7.5 ml, $135</span><span class="bar mute"><i style="--w:100%"></i></span><b>$27.00</b></li>
+          <li class="row"><span>Byredo current set, six 2 ml, $60</span><span class="bar mute"><i style="--w:37%"></i></span><b>$10.00</b></li>
+          <li class="row"><span>Byredo Scent Match, eight 2 ml, $75</span><span class="bar hl"><i style="--w:34.7%"></i></span><b>$9.38</b></li>
+        </ul>
+        <p class="src">The $75 set is redeemable toward a 50 ml or 100 ml bottle, lowering a $235 bottle to $160. Competitor prices: Diptyque (2026); Byredo (2026).</p>
+      </div>
+
+      <div class="block two">
+        <div>
+          <h3>Action 1: Scent Match Discovery Set</h3>
+          <p class="sub">First-year targets</p>
+          <ul class="calc">
+            <li>Sensory-first consumers <span>73,000</span></li>
+            <li>Purchase conversion <span>2%</span></li>
+            <li>Sets sold <span>1,460</span></li>
+            <li class="tot">Set revenue at $75 <span>$109,500</span></li>
+            <li>Full-size conversion within 6 months <span>15% (about 219 bottles)</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Action 2: Complimentary Sephora.com samples</h3>
+          <p class="sub">First-year targets</p>
+          <ul class="calc">
+            <li>Samples distributed <span>9,000</span></li>
+            <li>Convert to a full-size bottle <span>3% (270)</span></li>
+            <li class="tot">Revenue at $235 <span>$63,450</span></li>
+            <li>Sampling cost per purchase <span>about $17</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="src">Figures scale to an assumed audience of 100,000 consumers and several planning assumptions (25% shop on Sephora.com, 50% choose Byredo, $0.50 per sample). They show the logic of the plan and are not forecasts of Byredo’s sales.</p>
+    </div>
+    <div class="tools">
+      <button class="btn" type="button" onclick="window.print()">Save as PDF</button>
+      <span class="src" style="margin:0">Choose “Save as PDF” in the print window.</span>
+    </div>
+  </section>
+
+  <section class="p-sec" aria-labelledby="result">
+    <h2 id="result">Result and reflection</h2>
+    <div>
+      <p>Placing the research and the targets together shows how one customer need leads to two actions and a measurable goal. It lets a reviewer follow the strategy in a minute, before opening the full deck.</p>
+      <p>Next time I would test it with someone outside the class and ask them to explain the plan back to me, to find out which part is still unclear.</p>
+    </div>
+  </section>
+
+  <nav class="p-next" aria-label="Project pages">
+    <a href="persona.html">Back: Persona</a>
+    <a href="executional-1.html">Next: Executional Element 1</a>
+  </nav>
+</main>
+
+<footer class="site-footer"><div class="wrap">
+  <span>Maya Terzi, MK 400 Marketing Portfolio</span><a href="contact.html">Contact</a>
+</div></footer>
+
+<script>
+const blocks=document.querySelectorAll(".block");
+if("IntersectionObserver" in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.25});
+  blocks.forEach(b=>io.observe(b));
+}else{blocks.forEach(b=>b.classList.add("in"))}
+</script>
+</body>
+</html>
