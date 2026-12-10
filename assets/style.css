@@ -19,7 +19,7 @@ button{font:inherit;color:inherit}
 .menu a:hover{background:#E4E3DF}
 
 /* Hero + scent builder */
-.hero{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center;padding:3.5rem 0 5rem}
+.hero{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center;padding:3.5rem 5rem}
 h1{font-weight:200;font-size:clamp(3rem,7.4vw,6.2rem);line-height:.98;letter-spacing:-.02em;margin:0 0 1.75rem}
 .lede{max-width:34ch;margin:0 0 2rem;color:var(--soft)}
 .btn{display:inline-block;padding:.8rem 1.6rem;border:1px solid var(--ink);background:none;text-decoration:none;font-size:.95rem;letter-spacing:.06em;cursor:pointer}
@@ -51,7 +51,7 @@ h1{font-weight:200;font-size:clamp(3rem,7.4vw,6.2rem);line-height:.98;letter-spa
 .reset{background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;color:var(--soft);font-size:.9rem}
 
 /* About + deliverables */
-.about{display:grid;grid-template-columns:.7fr 1.3fr;gap:4rem;border-top:1px solid var(--line);padding:4.5rem 0}
+.about{display:grid;grid-template-columns:.7fr 1.3fr;gap:4rem;border-top:1px solid var(--line);padding-block:4.5rem}
 .portrait{margin:0}
 .portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--line);filter:grayscale(1) contrast(1.02)}
 h2{font-weight:200;font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.1;letter-spacing:-.01em;margin:0 0 1.25rem}
@@ -60,7 +60,7 @@ h2{font-weight:200;font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.1;letter-s
 .deliverables a{display:flex;justify-content:space-between;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:1.25rem;font-weight:200;transition:padding .35s}
 .deliverables a:hover{padding-left:1rem}
 .deliverables span{font-size:.9rem;font-weight:300;color:var(--soft);align-self:center}
-.work{padding:0 0 5rem}
+.work{padding-bottom:5rem}
 .site-footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--soft);font-size:.9rem}
 .site-footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
