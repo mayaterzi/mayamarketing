@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maya Terzi | MK 400 Marketing Portfolio</title>
-<meta name="description" content="Maya Terzi's marketing portfolio: a discovery-focused growth plan for Byredo, with persona, infographic, executional elements, AI rollout agent, and executive deck.">
+<meta name="description" content="Maya Terzi's marketing portfolio: a fragrance discovery strategy for Byredo, built around the Scent Match Discovery Set and complimentary Sephora.com samples.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
@@ -34,33 +34,31 @@
 <main>
   <section class="wrap hero" aria-labelledby="headline">
     <div>
-      <h1 id="headline">Choose your own eight.</h1>
-      <p class="lede">My MK 400 plan for Byredo lets sensory-first shoppers build a discovery set around the scents they are most curious about. Try it: pick eight.</p>
+      <h1 id="headline">Eight scents, composed by you.</h1>
+      <p class="lede">The Byredo Scent Match Discovery Set is my MK 400 growth strategy: eight 2 ml vials chosen from the Eau de Parfum collection, so a fragrance is lived with before a bottle is bought. Compose yours.</p>
       <div class="links"><a class="btn solid" href="brand.html">Read the plan</a></div>
     </div>
 
     <div class="builder" aria-label="Scent Match Discovery Set builder">
       <ol class="slots" id="slots" aria-label="Your eight vials"></ol>
       <div class="status">
-        <span><strong id="count">0 of 8</strong> chosen</span>
-        <span>$75 for eight 2 ml vials, about $9.38 each</span>
+        <span><strong id="count">0 of 8</strong> selected</span>
+        <span>Eight 2 ml vials, $75, redeemable toward a 50 ml or 100 ml bottle</span>
       </div>
       <ul class="scents" id="scents"></ul>
-      <p class="done" id="done" aria-live="polite">Select a scent to fill a vial.</p>
+      <p class="done" id="done" aria-live="polite">Select a scent to begin your set.</p>
       <button class="reset" id="reset" type="button">Start over</button>
     </div>
   </section>
 
   <section class="wrap about" aria-labelledby="about-title">
     <figure class="portrait">
-      <!-- Save your portrait from mayaterzi.com/maya/portrait.png into /assets/ -->
       <img src="assets/portrait.png" alt="Portrait of Maya Terzi" width="800" height="1000">
     </figure>
     <div>
       <h2 id="about-title">Maya Terzi, designer and art director</h2>
-      <p>I work across art direction, fashion, and visual storytelling. I founded Terzi Evi and Cha$e a bag co., co-lead The Walk Thru, and recently graduated from Bentley University with a B.S. in Creative Industries and Marketing. This portfolio walks through my MK 400 plan for Byredo.</p>
+      <p>I work across art direction, fashion, and visual storytelling. I founded Terzi Evi and Cha$e a bag co., co-lead The Walk Thru, and recently graduated from Bentley University with a B.S. in Creative Industries and Marketing. This portfolio presents my MK 400 plan for Byredo, a strategy that honors the brand’s artistry while making its fragrances easier to discover.</p>
       <div class="links">
-        <!-- TODO: replace with your real resume file and LinkedIn URL -->
         <a class="btn" href="assets/maya-terzi-resume.pdf">Resume</a>
         <a class="btn" href="https://www.linkedin.com/in/maya-terzi">LinkedIn</a>
       </div>
@@ -69,12 +67,12 @@
 
   <section class="wrap work" id="work" aria-label="Project pages">
     <ul class="deliverables">
-      <li><a href="persona.html">Persona <span>Who the plan is for</span></a></li>
-      <li><a href="infographic.html">Infographic <span>The plan at a glance</span></a></li>
-      <li><a href="executional-1.html">Executional Element 1 <span>Scent Match Discovery Set</span></a></li>
-      <li><a href="executional-2.html">Executional Element 2 <span>Free Sephora samples</span></a></li>
+      <li><a href="persona.html">Persona <span>Elena Rossi, the design-conscious enthusiast</span></a></li>
+      <li><a href="infographic.html">Infographic <span>The strategy at a glance</span></a></li>
+      <li><a href="executional-1.html">Executional Element 1 <span>The Scent Match Discovery Set</span></a></li>
+      <li><a href="executional-2.html">Executional Element 2 <span>Complimentary samples at Sephora.com</span></a></li>
       <li><a href="ai-agent.html">AI Rollout Agent <span>Interactive</span></a></li>
-      <li><a href="executive-deck.html">Executive PowerPoint <span>The whole plan</span></a></li>
+      <li><a href="executive-deck.html">Executive PowerPoint <span>The complete plan</span></a></li>
     </ul>
   </section>
 </main>
@@ -111,8 +109,8 @@ function render(){
   });
   $("count").textContent=picked.length+" of "+MAX;
   $("done").innerHTML=picked.length===MAX
-    ? 'Your set is complete. This is Marketing Action 1 in my plan. <a href="executional-1.html">See how it works</a>'
-    : picked.length?`Choose ${MAX-picked.length} more.`:"Select a scent to fill a vial.";
+    ? 'Your Scent Match set is complete. This is Marketing Action 1 in my plan. <a href="executional-1.html">See how it works</a>'
+    : picked.length?`Select ${MAX-picked.length} more to complete your set.`:"Select a scent to begin your set.";
 }
 list.addEventListener("click",e=>{
   const b=e.target.closest(".scent"); if(!b) return;
