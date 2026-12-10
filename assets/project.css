@@ -1,0 +1,19 @@
+/* Shared layout for the six project pages (Challenge / Approach / Documents / Result) */
+.p-intro{padding:3.5rem 0 3rem}
+.p-intro h1{margin:0 0 1rem}
+.p-intro p{margin:0;color:var(--soft);max-width:44ch}
+.p-sec{display:grid;grid-template-columns:.5fr 1.5fr;gap:4rem;border-top:1px solid var(--line);padding:2.75rem 0}
+.p-sec h2{margin:0;font-size:1.6rem}
+.p-sec p{margin:0 0 1.15rem;max-width:60ch}
+.p-sec p:last-child{margin-bottom:0}
+.p-docs{border-top:1px solid var(--line);padding:2.75rem 0}
+.p-docs h2{margin:0 0 1.75rem;font-size:1.6rem}
+.p-docs figure{margin:0}
+.p-docs img{display:block;width:100%;height:auto;background:var(--glass);border:1px solid var(--line)}
+.p-docs figcaption{margin-top:.9rem;font-size:.88rem;color:var(--soft);display:flex;gap:1.5rem;flex-wrap:wrap}
+.glance{list-style:none;margin:1.75rem 0 0;padding:0;border-top:1px solid var(--line);max-width:60ch}
+.glance li{display:flex;justify-content:space-between;gap:1.5rem;padding:.7rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.glance span{color:var(--soft)}
+.ai-note{border-left:1px solid var(--ink);padding-left:1.25rem;margin-top:1.5rem!important}
+.p-next{border-top:1px solid var(--line);padding:2rem 0 4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:820px){.p-sec{grid-template-columns:1fr;gap:1rem}}
